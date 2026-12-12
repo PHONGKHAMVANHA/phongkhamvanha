@@ -285,6 +285,14 @@ footer a:hover{color:#fff}
 .bar a.p{background:var(--lime);color:#0a2a17}
 @media(max-width:760px){.bar{display:grid}}
 </style>
+<style>.sb{display:flex;align-items:center;gap:10px;background:var(--bg);border:2px solid var(--line);border-radius:999px;padding:6px 6px 6px 18px;max-width:640px}
+.sb:focus-within{border-color:var(--lime)}.sb svg{width:22px;height:22px;flex:none;color:var(--mute)}
+.sb input{flex:1;min-width:0;border:0;background:transparent;font:inherit;font-size:17px;color:var(--ink);padding:10px 0;outline:0}
+.sb .btn{flex:none}
+#benh-ly{background:var(--soft)}#benh-ly .sb{margin:22px 0 20px}
+#benh-ly .tags{display:flex;flex-wrap:wrap;gap:10px}
+#benh-ly .tags a{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:8px 16px;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}
+#benh-ly .tags a:hover{border-color:var(--g2);color:var(--g2)}#benh-ly .tags .more{background:var(--g);color:#fff;border-color:var(--g)}</style>
 </head>
 <body>
 
@@ -292,7 +300,7 @@ footer a:hover{color:#fff}
  <div class="w hd">
   <a class="brand" href="#top"><img src="img/mark-white.png" alt=""><span><b>VÂN HÀ Clinic</b><small>Tận tâm chăm sóc gia đình bạn</small></span></a>
   <nav id="nav">
-   <a href="#gioi-thieu">Giới thiệu</a><a href="#bac-si">Bác sĩ</a><a href="#dich-vu">Dịch vụ</a><a href="#goi-kham">Gói khám</a><a href="#bang-gia">Xét nghiệm</a><a href="#cam-nang">Cẩm nang</a><a href="#lien-he">Liên hệ</a>
+   <a href="#gioi-thieu">Giới thiệu</a><a href="#bac-si">Bác sĩ</a><a href="#dich-vu">Dịch vụ</a><a href="#goi-kham">Gói khám</a><a href="#bang-gia">Xét nghiệm</a><a href="#cam-nang">Cẩm nang</a><a href="benh-ly/">Bệnh lý A–Z</a><a href="#lien-he">Liên hệ</a>
   </nav>
   <a class="btn p call" href="#dat-lich">Đặt lịch khám</a>
   <button class="menu" id="menu" aria-label="Mở menu" aria-expanded="false"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
@@ -443,6 +451,13 @@ footer a:hover{color:#fff}
   <div class="swipe">Vuốt ngang để xem thêm bài viết ›</div>
  </div>
 </section>
+
+<section id="benh-ly" class="hl"><div class="w">
+  <h2>Thư viện bệnh lý A–Z</h2>
+  <p class="lead">Tra cứu nhanh về bệnh thường gặp: dấu hiệu, khi nào cần đi khám, chẩn đoán và điều trị. Do bác sĩ phòng khám biên soạn.</p>
+  <form class="sb" action="benh-ly/" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input name="q" type="search" placeholder="Tìm bệnh, triệu chứng…" aria-label="Tìm bệnh"><button class="btn p">Tìm</button></form>
+  <div class="tags"><a href="benh-ly/dai-thao-duong-type-2/">Đái tháo đường type 2</a><a href="benh-ly/gan-nhiem-mo/">Gan nhiễm mỡ</a><a href="benh-ly/gout/">Gout</a><a href="benh-ly/nhan-tuyen-giap/">Nhân tuyến giáp</a><a href="benh-ly/roi-loan-mo-mau/">Rối loạn mỡ máu</a><a href="benh-ly/tang-huyet-ap/">Tăng huyết áp</a><a href="benh-ly/ung-thu-co-tu-cung/">Ung thư cổ tử cung</a><a href="benh-ly/ung-thu-tuyen-giap/">Ung thư tuyến giáp</a><a href="benh-ly/ung-thu-vu/">Ung thư vú</a><a href="benh-ly/viem-gan-b/">Viêm gan B</a><a class="more" href="benh-ly/">Xem tất cả ›</a></div>
+ </div></section>
 
 <section class="faq" id="hoi-dap">
  <div class="w fq">
