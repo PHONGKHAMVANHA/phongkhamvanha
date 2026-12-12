@@ -192,7 +192,7 @@ form .btn:hover{background:var(--deep)}
 .map img{width:100%;aspect-ratio:16/9;object-fit:cover;filter:saturate(.9)}
 .map span{position:absolute;left:14px;bottom:14px;background:#fff;color:var(--g);font-weight:700;padding:10px 16px;border-radius:99px;font-size:15px}
 @media(max-width:900px){.bg{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:480px){form{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){form{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:18px 16px;gap:10px;scroll-margin-top:68px}form label:nth-of-type(n+3){grid-column:1/-1}form h3{font-size:22px}form input,form select{min-height:44px;padding:8px 10px}form textarea{min-height:60px}form label{gap:4px}}
 
 .art{text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}.art:hover{transform:translateY(-3px);box-shadow:0 10px 24px #0b5d3322}
 .faq{background:var(--soft)}

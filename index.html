@@ -200,7 +200,7 @@ form .btn:hover{background:var(--deep)}
 .map img{width:100%;aspect-ratio:16/9;object-fit:cover;filter:saturate(.9)}
 .map span{position:absolute;left:14px;bottom:14px;background:#fff;color:var(--g);font-weight:700;padding:10px 16px;border-radius:99px;font-size:15px}
 @media(max-width:900px){.bg{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:480px){form{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){form{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:18px 16px;gap:10px;scroll-margin-top:68px}form label:nth-of-type(n+3){grid-column:1/-1}form h3{font-size:22px}form input,form select{min-height:44px;padding:8px 10px}form textarea{min-height:60px}form label{gap:4px}}
 
 .art{text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}.art:hover{transform:translateY(-3px);box-shadow:0 10px 24px #0b5d3322}
 .faq{background:var(--soft)}
@@ -501,7 +501,7 @@ footer a:hover{color:#fff}
    <a class="map" href="https://maps.app.goo.gl/VdGVQYtAn98oEc3p9" target="_blank" rel="noopener"><img src="img/reception.webp" alt="Khu đón tiếp Phòng khám Vân Hà" loading="lazy"><span>Chỉ đường trên Google Maps ›</span></a>
   </div>
   <form id="f" novalidate>
-   <h3 class="full" id="dat-lich" style="margin:0;scroll-margin-top:96px">Đặt lịch khám</h3>
+   <h3 class="full" id="dat-lich" style="margin:0;scroll-margin-top:110px">Đặt lịch khám</h3>
    <label>Họ và tên<input id="fn" required autocomplete="name"></label>
    <label>Số điện thoại<input id="fp" type="tel" required autocomplete="tel" inputmode="tel"></label>
    <label>Dịch vụ quan tâm<select id="fs"><option>Khám Nội khoa</option><option>Gói khám sức khỏe</option><option>Tầm soát ung thư tuyến giáp</option><option>Tầm soát ung thư vú</option><option>Tầm soát ung thư cổ tử cung</option><option>Siêu âm</option><option>Khác</option></select></label>
@@ -612,5 +612,8 @@ document.getElementById('f').addEventListener('submit',e=>{
 });
 }
 </script>
+<script>{const go=()=>{const f=document.getElementById('f'),h=document.querySelector('header').offsetHeight,top=f.getBoundingClientRect().top+scrollY-h-8;scrollTo({top,behavior:'smooth'})};
+document.addEventListener('click',e=>{const a=e.target.closest('a[href="#dat-lich"]');if(!a)return;e.preventDefault();const n=document.getElementById('nav');n&&n.classList.remove('open');go();history.replaceState(null,'','#dat-lich')});
+if(location.hash==='#dat-lich')addEventListener('load',()=>setTimeout(go,50))}</script>
 </body>
 </html>
