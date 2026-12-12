@@ -85,7 +85,7 @@ nav a:hover{background:#ffffff1f;opacity:1}
 .docs{background:var(--soft)}
 .dg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:34px}
 .doc{background:var(--card);border-radius:22px;overflow:hidden;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
-.doc img{width:100%;height:100%;object-fit:cover;object-position:top;min-height:320px;background:#cfe6f5}
+.doc img{width:100%;height:auto;aspect-ratio:4/5;align-self:start;object-fit:cover;object-position:top;background:#cfe6f5;border-radius:0 0 18px 0}
 .doc .t{padding:26px 24px}
 .doc .role{color:var(--g2);font-weight:700;font-size:14.5px;margin-bottom:12px}
 .doc ul{padding-left:18px;margin:0 0 14px;color:var(--mute);font-size:15px}
@@ -103,6 +103,8 @@ nav a:hover{background:#ffffff1f;opacity:1}
 .svc .by{font-size:14px;color:var(--mute);margin-bottom:12px}
 .svc ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px}
 .svc li{display:flex;gap:8px;font-size:15.5px}
+.svc ul.one{grid-template-columns:minmax(0,1fr);gap:7px}
+.hrs{display:grid;grid-template-columns:max-content max-content;gap:2px 18px}
 .svc li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--lime);margin-top:9px}
 @media(max-width:860px){.sg{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:440px){.svc ul{grid-template-columns:minmax(0,1fr)}}
@@ -174,7 +176,7 @@ nav a:hover{background:#ffffff1f;opacity:1}
 .bk{background:var(--g);color:#fff}
 .bk h2{color:#fff}
 .bg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
-form{background:#fff;color:#14231b;border-radius:22px;padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form{background:#fff;color:#14231b;border-radius:22px;padding:26px;display:grid;align-content:start;align-self:start;grid-template-columns:1fr 1fr;gap:14px}
 form label{font-size:14px;font-weight:600;display:grid;gap:6px}
 form .full{grid-column:1/-1}
 form input,form select,form textarea{font:inherit;font-size:16px;min-height:48px;border:1px solid #c9d8cb;border-radius:10px;padding:10px 12px;background:#fff;color:#14231b;width:100%}

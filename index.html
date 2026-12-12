@@ -93,7 +93,7 @@ nav a:hover{background:#ffffff1f;opacity:1}
 .docs{background:var(--soft)}
 .dg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:34px}
 .doc{background:var(--card);border-radius:22px;overflow:hidden;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
-.doc img{width:100%;height:100%;object-fit:cover;object-position:top;min-height:320px;background:#cfe6f5}
+.doc img{width:100%;height:auto;aspect-ratio:4/5;align-self:start;object-fit:cover;object-position:top;background:#cfe6f5;border-radius:0 0 18px 0}
 .doc .t{padding:26px 24px}
 .doc .role{color:var(--g2);font-weight:700;font-size:14.5px;margin-bottom:12px}
 .doc ul{padding-left:18px;margin:0 0 14px;color:var(--mute);font-size:15px}
@@ -111,6 +111,8 @@ nav a:hover{background:#ffffff1f;opacity:1}
 .svc .by{font-size:14px;color:var(--mute);margin-bottom:12px}
 .svc ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px}
 .svc li{display:flex;gap:8px;font-size:15.5px}
+.svc ul.one{grid-template-columns:minmax(0,1fr);gap:7px}
+.hrs{display:grid;grid-template-columns:max-content max-content;gap:2px 18px}
 .svc li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--lime);margin-top:9px}
 @media(max-width:860px){.sg{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:440px){.svc ul{grid-template-columns:minmax(0,1fr)}}
@@ -182,7 +184,7 @@ nav a:hover{background:#ffffff1f;opacity:1}
 .bk{background:var(--g);color:#fff}
 .bk h2{color:#fff}
 .bg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
-form{background:#fff;color:#14231b;border-radius:22px;padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form{background:#fff;color:#14231b;border-radius:22px;padding:26px;display:grid;align-content:start;align-self:start;grid-template-columns:1fr 1fr;gap:14px}
 form label{font-size:14px;font-weight:600;display:grid;gap:6px}
 form .full{grid-column:1/-1}
 form input,form select,form textarea{font:inherit;font-size:16px;min-height:48px;border:1px solid #c9d8cb;border-radius:10px;padding:10px 12px;background:#fff;color:#14231b;width:100%}
@@ -313,7 +315,7 @@ footer a:hover{color:#fff}
       <li>Nghiên cứu sinh từ năm 2015 và đã bảo vệ thành công luận án Tiến sĩ y khoa.</li>
       <li>Công tác tại Trung tâm Cấp cứu A9, Bệnh viện Bạch Mai đến nay.</li>
      </ul>
-     <div class="tags"><span>Bệnh nội khoa</span><span>Bệnh mạn tính</span><span>Tim mạch, huyết áp</span><span>Gan, tiêu hóa</span><span>Hô hấp</span></div>
+     <div class="tags"><span>Nội khoa tổng quát</span><span>Bệnh mạn tính</span><span>Tim mạch</span><span>Nội tiết – chuyển hóa</span><span>Hô hấp</span><span>Tiêu hóa</span><span>Gan mật</span><span>Thận – tiết niệu</span><span>Cơ xương khớp</span></div>
     </div>
    </article>
    <article class="doc">
@@ -327,7 +329,7 @@ footer a:hover{color:#fff}
       <li>Khóa đào tạo chuyên sâu chẩn đoán hình ảnh Vú của Đại học Sydney, Trung tâm chẩn đoán hình ảnh Singapore.</li>
       <li>Tham gia báo cáo tại nhiều hội nghị khoa học trong và ngoài nước.</li>
      </ul>
-     <div class="tags"><span>Ung thư vú</span><span>Ung thư tuyến giáp</span><span>Phụ khoa</span><span>Siêu âm 4D</span></div>
+     <div class="tags"><span>Ung thư vú</span><span>Ung thư tuyến giáp</span><span>Ung thư phụ khoa</span><span>Siêu âm tổng quát</span><span>Siêu âm mạch máu</span><span>Siêu âm 4D</span></div>
     </div>
    </article>
   </div>
@@ -341,9 +343,10 @@ footer a:hover{color:#fff}
    <article class="svc">
     <img src="img/lay-mau.webp" alt="Lấy máu xét nghiệm tại phòng khám" loading="lazy">
     <div class="t">
-     <h3>Nội khoa và chăm sóc sức khỏe tổng quát</h3>
+     <h3>Nội khoa tổng quát và quản lý sức khỏe</h3>
      <div class="by">Phụ trách: TS.BS. Nguyễn Tuấn Đạt</div>
-     <ul><li>Khám, điều trị bệnh nội khoa</li><li>Tăng huyết áp, tim mạch</li><li>Đái tháo đường, mỡ máu</li><li>Bệnh gan, men gan, viêm gan virus</li><li>Bệnh hô hấp, tiêu hóa</li><li>Quản lý bệnh mạn tính</li><li>Khám sức khỏe tổng quát</li><li>Xét nghiệm máu, nước tiểu</li></ul>
+     <p style="font-size:15.5px;margin-bottom:12px">Khám, chẩn đoán, điều trị và quản lý toàn diện các bệnh lý nội khoa cấp tính và mạn tính.</p>
+     <ul class="one"><li><span><b>Tim mạch:</b> Tăng huyết áp, bệnh mạch vành, suy tim, rối loạn mỡ máu.</span></li><li><span><b>Nội tiết – chuyển hóa:</b> Đái tháo đường, bệnh tuyến giáp, béo phì, gout.</span></li><li><span><b>Gan mật:</b> Gan nhiễm mỡ, tăng men gan, viêm gan virus, xơ gan.</span></li><li><span><b>Thận – tiết niệu:</b> Bệnh thận mạn, suy giảm chức năng thận, rối loạn điện giải.</span></li><li><span><b>Hô hấp:</b> Viêm phổi, hen phế quản, COPD.</span></li><li><span><b>Tiêu hóa:</b> Viêm dạ dày, trào ngược, viêm đại tràng.</span></li><li><span><b>Cơ xương khớp:</b> Thoái hóa khớp, viêm khớp, loãng xương.</span></li><li><span><b>Nội khoa tổng quát:</b> Thiếu máu, nhiễm khuẩn, các bệnh lý nội khoa thường gặp.</span></li><li><span><b>Chăm sóc sức khỏe:</b> Khám tổng quát, xét nghiệm, tầm soát bệnh lý và quản lý bệnh mạn tính.</span></li></ul>
     </div>
    </article>
    <article class="svc">
@@ -409,8 +412,8 @@ footer a:hover{color:#fff}
    <h2>Chuẩn bị trước khi khám</h2>
    <p class="lead">Chuẩn bị đúng giúp kết quả chính xác và buổi khám nhanh gọn hơn.</p>
    <ul class="prep">
-    <li><b>Xét nghiệm máu lúc đói</b> (đường máu, mỡ máu, gói khám sức khỏe): nhịn ăn 8–12 giờ, vẫn được uống nước lọc. Lịch khám buổi sáng thứ Bảy, Chủ nhật rất thuận tiện cho việc này.</li>
-    <li><b>Siêu âm ổ bụng:</b> nhịn ăn khoảng 6 giờ; uống nước và nhịn tiểu nếu cần xem bàng quang, tử cung qua thành bụng.</li>
+    <li><b>Xét nghiệm máu lúc đói</b> (đường máu, mỡ máu): nhịn ăn 6–8 giờ, vẫn uống nước và uống thuốc hằng ngày bình thường. Các xét nghiệm khác có thể không cần nhịn ăn.</li>
+    <li><b>Siêu âm ổ bụng:</b> uống nước và nhịn tiểu nếu cần xem bàng quang, tử cung qua thành bụng.</li>
     <li><b>Khám phụ khoa, ThinPrep, HPV:</b> không trong ngày có kinh; 48 giờ trước không quan hệ, không thụt rửa hay đặt thuốc âm đạo.</li>
     <li><b>Siêu âm tuyến giáp, tuyến vú:</b> không cần nhịn ăn. Khám vú tốt nhất sau sạch kinh khoảng 1 tuần.</li>
     <li><b>Mang theo</b> kết quả khám, đơn thuốc cũ và các thuốc đang dùng.</li>
@@ -438,10 +441,10 @@ footer a:hover{color:#fff}
    <dl>
     <dt>Địa chỉ</dt><dd>Số 15 Liền kề Lacasta, Khu đô thị mới Văn Phú, Kiến Hưng, Hà Đông, Hà Nội<br><small style="opacity:.85">Đến nơi chưa tìm thấy, quý khách vui lòng gọi 0911.158.484.</small></dd>
     <dt>Hotline</dt><dd><a href="tel:0911158484">091.115.8484</a> (gọi hoặc Zalo)</dd>
-    <dt>Giờ khám</dt><dd>Thứ 2 – Thứ 6: 17h30 – 20h00<br>Thứ 7: 7h30 – 12h00<br>Chủ nhật: 7h30 – 12h00</dd>
+    <dt>Giờ khám</dt><dd class="hrs"><span>Thứ 2 – Thứ 6</span><span>17h30 – 20h00</span><span>Thứ 7</span><span>7h30 – 12h00</span><span>Chủ nhật</span><span>7h30 – 12h00</span></dd>
     <dt>Email</dt><dd>phongkhamvanhahd@gmail.com</dd>
    </dl>
-   <a class="map" href="https://maps.app.goo.gl/VdGVQYtAn98oEc3p9" target="_blank" rel="noopener"><img src="img/mat-tien.webp" alt="Mặt tiền phòng khám" loading="lazy" style="object-position:center 20%"><span>Chỉ đường trên Google Maps ›</span></a>
+   <a class="map" href="https://maps.app.goo.gl/VdGVQYtAn98oEc3p9" target="_blank" rel="noopener"><img src="img/reception.webp" alt="Khu đón tiếp Phòng khám Vân Hà" loading="lazy"><span>Chỉ đường trên Google Maps ›</span></a>
   </div>
   <form id="f" novalidate>
    <h3 class="full" style="margin:0">Đặt lịch khám</h3>
