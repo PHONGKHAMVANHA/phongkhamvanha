@@ -280,7 +280,30 @@ footer a:hover{color:#fff}
 @media(max-width:900px){.hpic{min-height:0;align-self:auto}.hpic img{position:static;display:block;width:100%;height:auto;aspect-ratio:1181/1240;object-fit:contain}}
 .qa summary,.pkg summary{text-align:left;align-items:flex-start}.qa summary::-webkit-details-marker,.pkg summary::-webkit-details-marker{display:none}.qa summary::marker,.pkg summary::marker{content:""}.qa summary::after,.pkg summary::after{flex:none;margin-left:auto}
 </style>
-<style>.draft{background:#fff4d6;color:#5a4300;text-align:center;font-weight:700;font-size:14.5px;padding:10px 16px;border-bottom:1px solid #f0d98a}.refs{margin-top:28px;font-size:14.5px;color:var(--mute)}.refs summary{cursor:pointer;font-weight:700;color:var(--ink)}.refs li{margin:4px 0}.rbody table{border-collapse:collapse;width:100%;font-size:.93em;margin:14px 0}.rbody th,.rbody td{border:1px solid #dfe6e9;padding:8px 10px;text-align:left;vertical-align:top}.rbody th{background:#eef6f6;font-weight:600}@media(max-width:600px){.rbody table{font-size:.84em}.rbody th,.rbody td{padding:6px}}.rbody{padding-top:40px}.rel{max-width:720px;margin:0 auto;padding:0 20px 80px}.rel h2{font-size:24px}.rel a{display:block;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:600;color:var(--g2)}</style>
+<style>.draft{background:#fff4d6;color:#5a4300;text-align:center;font-weight:700;font-size:14.5px;padding:10px 16px;border-bottom:1px solid #f0d98a}.refs{margin-top:28px;font-size:14.5px;color:var(--mute)}.refs summary{cursor:pointer;font-weight:700;color:var(--ink)}.refs li{margin:4px 0}.rbody table{border-collapse:collapse;width:100%;font-size:.93em;margin:14px 0}.rbody th,.rbody td{border:1px solid #dfe6e9;padding:8px 10px;text-align:left;vertical-align:top}.rbody th{background:#eef6f6;font-weight:600}@media(max-width:600px){.rbody table{font-size:.84em}.rbody th,.rbody td{padding:6px}}.rbody{padding-top:40px}.rel{max-width:720px;margin:0 auto;padding:0 20px 80px}.rel h2{font-size:24px}.rel a{display:block;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:600;color:var(--g2)}
+/* chia sẻ bài viết, theo dõi fanpage */
+.shr{background:var(--soft);border-radius:18px;padding:20px;margin-top:34px;scroll-margin-top:140px}
+.shr>b{display:block;font-size:18px;line-height:1.35;color:var(--g2);margin-bottom:14px}
+.shr-b{display:flex;flex-wrap:wrap;gap:10px}
+.shr-b .btn{background:var(--card);border-color:var(--line);color:var(--ink);padding:0 20px}
+.shr-b .btn:hover{border-color:var(--g2)}
+.shr-b svg{width:24px;height:24px;flex:none}
+.shr-b [hidden]{display:none}
+.shr-b.may button{order:-1}
+.shr-s{margin:0;font-size:15px;color:var(--mute);overflow-wrap:anywhere}
+.shr-s:not(:empty){margin-top:12px}
+.shr-f{display:flex;align-items:center;gap:14px;border-top:1px solid var(--line);margin-top:18px;padding-top:18px}
+.shr-f img{width:52px;height:52px;border-radius:50%;background:var(--g);padding:8px;object-fit:contain;flex:none}
+.shr-f span{flex:1;font-size:15px;line-height:1.4;color:var(--mute)}
+.shr-f span b{display:block;font-size:16.5px;color:var(--ink)}
+.shr-f .btn{background:var(--g);color:#fff;flex:none}
+.shr-f .btn:hover{background:var(--deep)}
+.shr-t{margin-left:auto;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;color:var(--g2);font-weight:700;font-size:15px;text-decoration:none}
+.shr-t:hover{border-color:var(--g2)}
+.upd+.shr-t{margin-left:12px}
+@media(max-width:760px){.shr-t{display:none}.bar.b4{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:520px){.shr-b .btn,.shr-f .btn{width:100%}.shr-f{flex-wrap:wrap}}
+</style>
 </head>
 <body>
 <header>
@@ -299,7 +322,7 @@ footer a:hover{color:#fff}
 <div class="c"><a href="../cam-nang/" style="text-decoration:none">Cẩm nang sức khỏe</a> · Tiêu hóa</div>
 <h1>Đau dạ dày và vi khuẩn H. pylori: xét nghiệm khi nào, điều trị ra sao?</h1>
 <p class="rl">Đau vùng thượng vị là lý do đi khám rất phổ biến. Vi khuẩn H. pylori là thủ phạm quan trọng gây viêm loét dạ dày và là yếu tố nguy cơ hàng đầu của ung thư dạ dày, nhưng có thể chữa khỏi nếu điều trị đúng.</p>
-<div class="rby"><img src="../img/bs-dat.webp" alt="TS.BS. Nguyễn Tuấn Đạt"><span>Tác giả<br><b>TS.BS. Nguyễn Tuấn Đạt</b></span></div>
+<div class="rby"><img src="../img/bs-dat.webp" alt="TS.BS. Nguyễn Tuấn Đạt"><span>Tác giả<br><b>TS.BS. Nguyễn Tuấn Đạt</b></span><a class="shr-t" href="#chia-se" data-gui><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 6.5-7 6.5v-4C8.5 14 5.3 15.6 3 19c.7-5.5 4-9.5 11-10z"/></svg>Chia sẻ</a></div>
 <p>Đau, nóng rát, đầy tức vùng thượng vị (trên rốn, dưới mũi ức) có thể do viêm dạ dày, loét dạ dày tá tràng, khó tiêu chức năng hoặc <a href="../benh-ly/trao-nguoc-da-day-thuc-quan/">trào ngược dạ dày – thực quản</a>. Đôi khi đau vùng này lại do bệnh tim, túi mật, tụy, nên đừng mặc định “cứ đau bụng trên là đau dạ dày”.</p>
 <h3>H. pylori là gì?</h3>
 <ul><li>Vi khuẩn sống trong lớp nhầy niêm mạc dạ dày, lây qua đường miệng – miệng, phân – miệng, thường trong gia đình từ nhỏ.</li><li>Tỷ lệ nhiễm ở Việt Nam cao, khoảng một nửa dân số trưởng thành.</li><li>Phần lớn người nhiễm không có triệu chứng, nhưng vi khuẩn gây viêm dạ dày mạn, <b>loét dạ dày tá tràng</b>, và được Tổ chức Y tế Thế giới xếp vào <b>tác nhân gây ung thư nhóm 1</b> đối với ung thư dạ dày.</li></ul>
@@ -316,6 +339,7 @@ footer a:hover{color:#fff}
 <h3>Phòng ngừa và chăm sóc dạ dày</h3>
 <ul><li>Rửa tay trước khi ăn, sau đi vệ sinh; ăn chín uống sôi; không nhai mớm cho trẻ; dùng đũa, thìa riêng khi gắp chung.</li><li>Khi một người trong gia đình nhiễm H. pylori, các thành viên khác có triệu chứng nên được xét nghiệm.</li><li>Ăn đúng bữa, không quá no; hạn chế rượu bia, thuốc lá, đồ muối mặn, hun khói.</li><li>Không tự dùng thuốc giảm đau chống viêm kéo dài. Xem <a href="../thuoc-giam-dau-ha-sot-an-toan/">Dùng thuốc giảm đau, hạ sốt an toàn</a>.</li></ul>
 <details class="refs"><summary>Tài liệu tham khảo</summary><ul><li>Mayo Clinic – H. pylori infection; Peptic ulcer</li><li>Malfertheiner P, et al. – Maastricht VI/Florence consensus report (Gut, 2022)</li><li>Hội Tiêu hóa Hoa Kỳ (ACG) – Clinical Guideline: Treatment of Helicobacter pylori Infection (2024)</li><li>Kyoto global consensus on Helicobacter pylori gastritis</li></ul></details>
+<aside class="shr" id="chia-se" aria-label="Chia sẻ bài viết và theo dõi fanpage"><b>Thấy bài này có ích? Gửi cho người thân cùng đọc.</b><div class="shr-b"><a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fphongkhamvanha.com%2Fdau-da-day-va-vi-khuan-h-pylori%2F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#0866ff"/><path fill="#fff" d="M13.4 20v-6.9h2.4l.4-2.9h-2.8V8.6c0-.9.3-1.4 1.5-1.4h1.4V4.6c-.3 0-1.1-.1-2-.1-2.1 0-3.4 1.3-3.4 3.5v2.2H8.6v2.9h2.3V20z"/></svg>Chia sẻ lên Facebook</a><button class="btn" type="button" data-gui hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 6.5-7 6.5v-4C8.5 14 5.3 15.6 3 19c.7-5.5 4-9.5 11-10z"/></svg><span>Chép link gửi Zalo</span></button></div><p class="shr-s" role="status"></p><div class="shr-f"><img src="../img/mark-white.png" alt="" loading="lazy"><span><b>Fanpage Phòng khám Vân Hà</b>Kiến thức sức khỏe ngắn gọn, dễ hiểu từ hai bác sĩ.</span><a class="btn" href="https://www.facebook.com/phongkhamvanha" target="_blank" rel="noopener">Theo dõi trên Facebook</a></div></aside>
 <div class="rcta"><b>Cần bác sĩ tư vấn?</b><span>Gọi hoặc nhắn Zalo 091.115.8484, hoặc</span><a class="btn p" href="../#dat-lich">Đặt lịch khám</a></div>
 <p class="disc">Bài viết mang tính tham khảo, không thay thế cho việc thăm khám và chỉ định của bác sĩ.</p>
 </article>
@@ -326,16 +350,18 @@ footer a:hover{color:#fff}
   <div><img src="../img/logo-white.png" alt="VÂN HÀ Clinic"><p><b style="color:#fff">Phòng khám Nội tổng hợp Vân Hà</b><br>Giấy phép hoạt động số 3456/HNO-GPHĐ<br>Phụ trách chuyên môn: TS.BS. Nguyễn Tuấn Đạt</p></div>
   <div><h4>Khám và tầm soát</h4><a href="../#bac-si">Đội ngũ bác sĩ</a><a href="../#dich-vu">Khám Nội khoa</a><a href="../#goi-kham">Gói khám sức khỏe</a><a href="../#goi-kham">Tầm soát ung thư</a><a href="../#bang-gia">Danh mục xét nghiệm</a><a href="../#hoi-dap">Chuẩn bị trước khi khám</a><a href="../#dat-lich">Đặt lịch khám</a></div>
   <div><h4>Thông tin sức khỏe</h4><a href="../benh-ly/">Thư viện bệnh lý A–Z</a><a href="../benh-ly/?g=T%E1%BA%A7m%20so%C3%A1t%20%E2%80%93%20Ph%C3%B2ng%20ng%E1%BB%ABa">Tầm soát – Phòng ngừa</a><a href="../benh-ly/?g=X%C3%A9t%20nghi%E1%BB%87m%20%E2%80%93%20Th%C4%83m%20d%C3%B2">Hiểu kết quả xét nghiệm</a><a href="../cam-nang/">Cẩm nang sức khỏe</a><a href="../#hoi-dap">Hỏi đáp thường gặp</a></div>
-  <div><h4>Liên hệ</h4><a href="tel:0911158484">Hotline 091.115.8484</a><a href="https://zalo.me/0911158484" target="_blank" rel="noopener">Zalo 091.115.8484</a><a href="https://maps.app.goo.gl/VdGVQYtAn98oEc3p9" target="_blank" rel="noopener">15 Liền kề Lacasta, KĐT Văn Phú, Kiến Hưng, Hà Đông, Hà Nội</a><a href="../#lien-he">T2–T6: 17h30–20h · T7, CN: 7h30–12h</a></div>
+  <div><h4>Liên hệ</h4><a href="tel:0911158484">Hotline 091.115.8484</a><a href="https://zalo.me/0911158484" target="_blank" rel="noopener">Zalo 091.115.8484</a><a href="https://www.facebook.com/phongkhamvanha" target="_blank" rel="noopener">Fanpage Facebook Phòng khám Vân Hà</a><a href="https://maps.app.goo.gl/VdGVQYtAn98oEc3p9" target="_blank" rel="noopener">15 Liền kề Lacasta, KĐT Văn Phú, Kiến Hưng, Hà Đông, Hà Nội</a><a href="../#lien-he">T2–T6: 17h30–20h · T7, CN: 7h30–12h</a></div>
  </div>
  <div class="w demo">© 2026 Phòng khám Vân Hà. Thông tin trên website mang tính tham khảo, không thay thế cho việc thăm khám trực tiếp.</div>
 </footer>
-<div class="bar">
+<div class="bar b4">
  <a href="tel:0911158484"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Gọi ngay</a>
  <a href="https://zalo.me/0911158484" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Zalo</a>
+ <a href="#chia-se" data-gui><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 6.5-7 6.5v-4C8.5 14 5.3 15.6 3 19c.7-5.5 4-9.5 11-10z"/></svg>Chia sẻ</a>
  <a class="p" href="../#dat-lich"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Đặt lịch</a>
 </div>
 
 <script>{const n=document.getElementById('nav'),b=document.getElementById('menu');b.onclick=()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)}}</script>
+<script src="../chia-se.js" defer></script>
 </body>
 </html>

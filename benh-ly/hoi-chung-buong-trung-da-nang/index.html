@@ -325,7 +325,30 @@ footer a:hover{color:#fff}
 .chips a.on{background:var(--g);color:#fff}
 .dbody section{scroll-margin-top:130px}}
 @media(max-width:600px){.lh{padding:30px 0 28px}.lh p{font-size:16px}.dg{grid-template-columns:1fr;gap:10px}.dc{padding:15px}
-.dh{padding-top:20px}.dh .rl{font-size:17px}.dbody h2{font-size:22px;margin-top:28px}.az a{width:34px;height:34px}.sb input{font-size:16px}}</style>
+.dh{padding-top:20px}.dh .rl{font-size:17px}.dbody h2{font-size:22px;margin-top:28px}.az a{width:34px;height:34px}.sb input{font-size:16px}}
+/* chia sẻ bài viết, theo dõi fanpage */
+.shr{background:var(--soft);border-radius:18px;padding:20px;margin-top:34px;scroll-margin-top:140px}
+.shr>b{display:block;font-size:18px;line-height:1.35;color:var(--g2);margin-bottom:14px}
+.shr-b{display:flex;flex-wrap:wrap;gap:10px}
+.shr-b .btn{background:var(--card);border-color:var(--line);color:var(--ink);padding:0 20px}
+.shr-b .btn:hover{border-color:var(--g2)}
+.shr-b svg{width:24px;height:24px;flex:none}
+.shr-b [hidden]{display:none}
+.shr-b.may button{order:-1}
+.shr-s{margin:0;font-size:15px;color:var(--mute);overflow-wrap:anywhere}
+.shr-s:not(:empty){margin-top:12px}
+.shr-f{display:flex;align-items:center;gap:14px;border-top:1px solid var(--line);margin-top:18px;padding-top:18px}
+.shr-f img{width:52px;height:52px;border-radius:50%;background:var(--g);padding:8px;object-fit:contain;flex:none}
+.shr-f span{flex:1;font-size:15px;line-height:1.4;color:var(--mute)}
+.shr-f span b{display:block;font-size:16.5px;color:var(--ink)}
+.shr-f .btn{background:var(--g);color:#fff;flex:none}
+.shr-f .btn:hover{background:var(--deep)}
+.shr-t{margin-left:auto;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;color:var(--g2);font-weight:700;font-size:15px;text-decoration:none}
+.shr-t:hover{border-color:var(--g2)}
+.upd+.shr-t{margin-left:12px}
+@media(max-width:760px){.shr-t{display:none}.bar.b4{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:520px){.shr-b .btn,.shr-f .btn{width:100%}.shr-f{flex-wrap:wrap}}
+</style>
 </head>
 <body>
 <header>
@@ -344,7 +367,7 @@ footer a:hover{color:#fff}
 <div class="crumb"><a href="../../">Trang chủ</a> › <a href="../">Bệnh lý A–Z</a> › <a href="../?g=S%E1%BA%A3n%20%E2%80%93%20Ph%E1%BB%A5%20khoa">Sản – Phụ khoa</a></div>
 <h1>Hội chứng buồng trứng đa nang (PCOS, tên mới PMOS)</h1>
 <p class="rl">Rối loạn nội tiết và chuyển hóa thường gặp ở phụ nữ trẻ: kinh thưa, mụn, rậm lông, khó có thai. Tên gọi mới PMOS nhấn mạnh đây là bệnh toàn thân, liên quan kháng insulin, tăng nguy cơ đái tháo đường, tim mạch. Kiểm soát tốt bằng lối sống và thuốc.</p>
-<div class="rby"><img src="../../img/bs-linh.webp" alt="ThS.BS. Nguyễn Thùy Linh"><span>Biên soạn<br><b>ThS.BS. Nguyễn Thùy Linh</b></span><span class="upd">Cập nhật<br><b>12/2026</b></span></div>
+<div class="rby"><img src="../../img/bs-linh.webp" alt="ThS.BS. Nguyễn Thùy Linh"><span>Biên soạn<br><b>ThS.BS. Nguyễn Thùy Linh</b></span><span class="upd">Cập nhật<br><b>12/2026</b></span><a class="shr-t" href="#chia-se" data-gui><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 6.5-7 6.5v-4C8.5 14 5.3 15.6 3 19c.7-5.5 4-9.5 11-10z"/></svg>Chia sẻ</a></div>
 </div></div>
 <div class="chips" role="navigation" aria-label="Mục lục"><a href="#tongquan">Tổng quan</a><a href="#trieuchung">Triệu chứng</a><a href="#khinao">Khi nào cần gặp bác sĩ</a><a href="#nguyennhan">Nguyên nhân</a><a href="#nguyco">Yếu tố nguy cơ</a><a href="#bienchung">Biến chứng</a><a href="#phongngua">Phòng ngừa</a><a href="#chandoan">Chẩn đoán</a><a href="#dieutri">Điều trị</a><a href="#chuanbi">Chuẩn bị đi khám</a></div>
 <div class="w dl">
@@ -365,6 +388,7 @@ footer a:hover{color:#fff}
 <p>Bác sĩ cũng cho xét nghiệm TSH, prolactin, đường huyết, HbA1c hoặc nghiệm pháp dung nạp glucose, mỡ máu, men gan, đo huyết áp, vòng eo để đánh giá chuyển hóa. Ở trẻ vị thành niên (dưới 8 năm kể từ lần có kinh đầu), không dùng siêu âm hoặc AMH để chẩn đoán vì buồng trứng nhiều nang noãn là bình thường ở tuổi này.</p><p class="tip">Bác sĩ sẽ thăm khám, siêu âm và tư vấn cụ thể các bước chẩn đoán, điều trị tiếp theo phù hợp với từng người.</p></section>
 <section id="dieutri"><h2>Điều trị</h2><p>Điều trị nhắm vào triệu chứng nổi bật và mong muốn của từng người (điều hòa kinh, giảm mụn, rậm lông, có con, phòng biến chứng chuyển hóa).</p><ul><li><b>Thay đổi lối sống</b> là nền tảng cho mọi người bệnh: chế độ ăn hạn chế đường, tinh bột tinh chế; tăng rau, đạm, chất xơ; vận động đều; ngủ đủ; giảm 5–10% cân nặng nếu thừa cân.</li><li><b>Điều hòa kinh nguyệt</b>: thuốc tránh thai nội tiết phối hợp hoặc progestin theo chu kỳ hay vòng tránh thai có nội tiết, giúp kinh đều, bảo vệ nội mạc tử cung, giảm mụn, rậm lông.</li><li><b>Cải thiện kháng insulin</b>: metformin trong một số trường hợp, nhất là người thừa cân, có rối loạn đường huyết. Thuốc giảm cân nhóm đồng vận GLP-1 có thể được bác sĩ cân nhắc cho người béo phì; không dùng khi đang mong con hoặc mang thai.</li><li><b>Mong con</b>: thuốc kích thích rụng trứng (letrozol là lựa chọn đầu tay; clomiphen là lựa chọn khác), kết hợp metformin khi cần; hỗ trợ sinh sản (thụ tinh trong ống nghiệm) khi thuốc không hiệu quả.</li><li><b>Mụn, rậm lông, rụng tóc</b>: thuốc bôi, thuốc tránh thai nội tiết, thuốc kháng androgen (ví dụ spironolacton, phải tránh thai đầy đủ khi dùng), laser hoặc triệt lông.</li><li><b>Sức khỏe tinh thần</b>: sàng lọc và hỗ trợ khi có lo âu, trầm cảm.</li></ul></section>
 <section id="chuanbi"><h2>Chuẩn bị đi khám</h2><ul><li>Ghi lại ngày kinh ít nhất 3–6 tháng gần nhất.</li><li>Cân nặng, vòng eo; các thay đổi về da, lông, tóc.</li><li>Tiền sử gia đình: buồng trứng đa nang, đái tháo đường.</li><li>Dự định có thai.</li><li>Danh sách thuốc, thực phẩm chức năng đang dùng.</li></ul></section>
+<aside class="shr" id="chia-se" aria-label="Chia sẻ bài viết và theo dõi fanpage"><b>Thấy bài này có ích? Gửi cho người thân cùng đọc.</b><div class="shr-b"><a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fphongkhamvanha.com%2Fbenh-ly%2Fhoi-chung-buong-trung-da-nang%2F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#0866ff"/><path fill="#fff" d="M13.4 20v-6.9h2.4l.4-2.9h-2.8V8.6c0-.9.3-1.4 1.5-1.4h1.4V4.6c-.3 0-1.1-.1-2-.1-2.1 0-3.4 1.3-3.4 3.5v2.2H8.6v2.9h2.3V20z"/></svg>Chia sẻ lên Facebook</a><button class="btn" type="button" data-gui hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 6.5-7 6.5v-4C8.5 14 5.3 15.6 3 19c.7-5.5 4-9.5 11-10z"/></svg><span>Chép link gửi Zalo</span></button></div><p class="shr-s" role="status"></p><div class="shr-f"><img src="../../img/mark-white.png" alt="" loading="lazy"><span><b>Fanpage Phòng khám Vân Hà</b>Kiến thức sức khỏe ngắn gọn, dễ hiểu từ hai bác sĩ.</span><a class="btn" href="https://www.facebook.com/phongkhamvanha" target="_blank" rel="noopener">Theo dõi trên Facebook</a></div></aside>
 <div class="rcta"><b>Cần bác sĩ tư vấn về hội chứng buồng trứng đa nang (pcos, tên mới pmos)?</b><span>Gọi hoặc nhắn Zalo 091.115.8484, hoặc</span><a class="btn p" href="../../#dat-lich">Đặt lịch khám</a></div>
 <details class="refs"><summary>Tài liệu tham khảo</summary><ol><li>Mayo Clinic – Polycystic ovary syndrome (PCOS)</li><li>International evidence-based guideline for the assessment and management of polycystic ovary syndrome (2023)</li><li>Hội Sản Phụ khoa Hoa Kỳ (ACOG) – Polycystic Ovary Syndrome (Practice Bulletin 194)</li></ol></details>
 <p class="disc">Nội dung mang tính tham khảo, không thay thế cho việc thăm khám và chỉ định của bác sĩ. Nếu có dấu hiệu cấp cứu, hãy gọi 115 hoặc đến cơ sở y tế gần nhất.</p>
@@ -377,18 +401,20 @@ footer a:hover{color:#fff}
   <div><img src="../../img/logo-white.png" alt="VÂN HÀ Clinic"><p><b style="color:#fff">Phòng khám Nội tổng hợp Vân Hà</b><br>Giấy phép hoạt động số 3456/HNO-GPHĐ<br>Phụ trách chuyên môn: TS.BS. Nguyễn Tuấn Đạt</p></div>
   <div><h4>Khám và tầm soát</h4><a href="../../#bac-si">Đội ngũ bác sĩ</a><a href="../../#dich-vu">Khám Nội khoa</a><a href="../../#goi-kham">Gói khám sức khỏe</a><a href="../../#goi-kham">Tầm soát ung thư</a><a href="../../#bang-gia">Danh mục xét nghiệm</a><a href="../../#hoi-dap">Chuẩn bị trước khi khám</a><a href="../../#dat-lich">Đặt lịch khám</a></div>
   <div><h4>Thông tin sức khỏe</h4><a href="../../benh-ly/">Thư viện bệnh lý A–Z</a><a href="../../benh-ly/?g=T%E1%BA%A7m%20so%C3%A1t%20%E2%80%93%20Ph%C3%B2ng%20ng%E1%BB%ABa">Tầm soát – Phòng ngừa</a><a href="../../benh-ly/?g=X%C3%A9t%20nghi%E1%BB%87m%20%E2%80%93%20Th%C4%83m%20d%C3%B2">Hiểu kết quả xét nghiệm</a><a href="../../cam-nang/">Cẩm nang sức khỏe</a><a href="../../#hoi-dap">Hỏi đáp thường gặp</a></div>
-  <div><h4>Liên hệ</h4><a href="tel:0911158484">Hotline 091.115.8484</a><a href="https://zalo.me/0911158484" target="_blank" rel="noopener">Zalo 091.115.8484</a><a href="https://maps.app.goo.gl/VdGVQYtAn98oEc3p9" target="_blank" rel="noopener">15 Liền kề Lacasta, KĐT Văn Phú, Kiến Hưng, Hà Đông, Hà Nội</a><a href="../../#lien-he">T2–T6: 17h30–20h · T7, CN: 7h30–12h</a></div>
+  <div><h4>Liên hệ</h4><a href="tel:0911158484">Hotline 091.115.8484</a><a href="https://zalo.me/0911158484" target="_blank" rel="noopener">Zalo 091.115.8484</a><a href="https://www.facebook.com/phongkhamvanha" target="_blank" rel="noopener">Fanpage Facebook Phòng khám Vân Hà</a><a href="https://maps.app.goo.gl/VdGVQYtAn98oEc3p9" target="_blank" rel="noopener">15 Liền kề Lacasta, KĐT Văn Phú, Kiến Hưng, Hà Đông, Hà Nội</a><a href="../../#lien-he">T2–T6: 17h30–20h · T7, CN: 7h30–12h</a></div>
  </div>
  <div class="w demo">© 2026 Phòng khám Vân Hà. Thông tin trên website mang tính tham khảo, không thay thế cho việc thăm khám trực tiếp.</div>
 </footer>
-<div class="bar">
+<div class="bar b4">
  <a href="tel:0911158484"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Gọi ngay</a>
  <a href="https://zalo.me/0911158484" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Zalo</a>
+ <a href="#chia-se" data-gui><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 6.5-7 6.5v-4C8.5 14 5.3 15.6 3 19c.7-5.5 4-9.5 11-10z"/></svg>Chia sẻ</a>
  <a class="p" href="../../#dat-lich"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Đặt lịch</a>
 </div>
 
 <script>{const n=document.getElementById('nav'),b=document.getElementById('menu');b.onclick=()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)}}</script>
 <script>{const ls=[...document.querySelectorAll('.toc a[href^="#"],.chips a')],ss=[...document.querySelectorAll('.dbody section')];
 const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){ls.forEach(a=>{const on=a.getAttribute('href')==='#'+e.target.id;a.classList.toggle('on',on);if(on&&a.parentNode.classList.contains('chips'))a.parentNode.scrollTo({left:a.offsetLeft-16,behavior:'smooth'})})}})},{rootMargin:'-30% 0px -65% 0px'});ss.forEach(s=>io.observe(s))}</script>
+<script src="../../chia-se.js" defer></script>
 </body>
 </html>
